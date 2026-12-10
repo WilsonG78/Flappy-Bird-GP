@@ -1,0 +1,17 @@
+[project]
+name = "flappy-bird-neat"
+version = "0.1.0"
+description = "Własny NEAT, Flappy Bird i analiza eksperymentów C5"
+requires-python = ">=3.12"
+dependencies = ["matplotlib>=3.9,<4", "pillow>=11,<14", "pygame>=2.6,<3", "jupyterlab>=4,<5", "ipykernel>=6,<8", "ipywidgets>=8,<9", "nbclient>=0.10,<1"]
+
+[project.scripts]
+flappy-train = "flappy_neat.__main__:main"
+flappy-play = "flappy_neat.play:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["flappy_neat"]

@@ -1,0 +1,43 @@
+{
+  "nodes": {
+    "0": 0.0,
+    "1": 0.0,
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "5": 0.0
+  },
+  "connections": {
+    "1": {
+      "source": 0,
+      "target": 5,
+      "weight": 1.273693858146657,
+      "enabled": true
+    },
+    "2": {
+      "source": 1,
+      "target": 5,
+      "weight": 1.0045525501629289,
+      "enabled": true
+    },
+    "3": {
+      "source": 2,
+      "target": 5,
+      "weight": 0.6911826822286682,
+      "enabled": true
+    },
+    "4": {
+      "source": 3,
+      "target": 5,
+      "weight": -1.101437336010847,
+      "enabled": true
+    },
+    "5": {
+      "source": 4,
+      "target": 5,
+      "weight": -1.2034802690936934,
+      "enabled": true
+    }
+  },
+  "fitness": 2.0
+}

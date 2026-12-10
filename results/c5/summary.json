@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "mode": "neat",
+  "evaluations": 20000,
+  "elapsed_seconds": 328.4154745230044,
+  "train_fitness": 27.0,
+  "test_mean": 27,
+  "test_success_rate": 1.0
+}

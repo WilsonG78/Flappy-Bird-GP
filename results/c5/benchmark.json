@@ -1,0 +1,18 @@
+{
+  "initial": {
+    "evaluations": 100,
+    "seconds": 0.48520946298958734,
+    "ms_per_evaluation": 4.852094629895873,
+    "nodes": 6,
+    "connections": 5,
+    "estimated_15_runs_seconds": 1455.628388968762
+  },
+  "expanded": {
+    "evaluations": 100,
+    "seconds": 0.29041128100652713,
+    "ms_per_evaluation": 2.9041128100652713,
+    "nodes": 26,
+    "connections": 97,
+    "estimated_15_runs_seconds": 871.2338430195814
+  }
+}
